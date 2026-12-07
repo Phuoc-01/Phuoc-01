@@ -6,7 +6,7 @@
 <!-- ⌨️ Terminal-style typing (mid-tone blue, visible on white and black) -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=800&color=0EA5E9&background=0D111700&center=true&vCenter=true&width=700&height=40&repeat=true&lines=%24+Tan+Phuoc;Software+%2B+AI+%7C+2nd-year+IT+Student;%24+git+add+-f+.venv;%24+docker+compose+up+-d+--build;%3E+RAG+%7C+Agent+%7C+System+Design;%22learning+a+little+more+every+day%22" alt="typing" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=800&color=0EA5E9&background=0D111700&center=true&vCenter=true&width=700&height=40&repeat=true&lines=Tan+Phuoc;Software+%2B+AI+%7C+2nd-year+IT+Student;%3E+git+add+-f+.venv;%3E+docker+compose+up+-d+--build;RAG+%7C+Agent+%7C+System+Design;%22learning+a+little+more+every+day%22" alt="typing" />
   </a>
 </p>
 
@@ -32,7 +32,7 @@
   Fuel ......... coffee + deadline
 ```
 
-I hope something I build is genuinely useful to other people, not just another unfinished side project.
+I hope something I build is genuinely useful to other people, not just another unfinished side project. Every line of code represents a deep, personal engagement with technology.
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:0891b2,100:0d1117&height=3&section=header" width="100%" height="3" /></p>
 
@@ -52,7 +52,7 @@ I hope something I build is genuinely useful to other people, not just another u
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:0891b2,100:0d1117&height=3&section=header" width="100%" height="3" /></p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&pause=1500&color=6B7280&center=true&vCenter=true&width=600&lines=%22Trying+to+understand+a+little+more+each+day+than+I+did+yesterday.%22" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&pause=1500&color=6B7280&center=true&vCenter=true&width=600&lines=%22I'd+rather+try+and+fail+than+never+try+at+all.%22" />
 </p>
 
 <p align="center">
